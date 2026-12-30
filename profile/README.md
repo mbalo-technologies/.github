@@ -1,130 +1,519 @@
-<div align="center">
-
 # Mbalo Technologies
 
-### Engineering Ideas Into Reality.
+**Engineering Ideas Into Reality.**
 
-**Building reliable software through engineering excellence,
-innovation, and continuous learning.**
-
-</div>
+> An independent software engineering initiative dedicated to building
+> reliable, innovative, and thoughtfully engineered software solutions.
 
 ---
 
-## 👋 Welcome to Mbalo Technologies
+## About Mbalo Technologies
 
-**Mbalo Technologies** is an independent software engineering
-initiative founded by Odwa Mbalo.
+Mbalo Technologies is an independent software engineering initiative
+founded by Odwa Mbalo.
 
-We focus on exploring, designing, and building software solutions
-across different areas of computer science and technology.
+Our focus is on designing, developing, and exploring software solutions
+across multiple areas of technology, including:
 
-Our work is driven by curiosity, engineering discipline,
-and a commitment to building software that is reliable,
-maintainable, and thoughtfully designed.
+- Backend engineering and distributed systems
+- Systems programming and low-level development
+- Financial technology and trading systems
+- Cloud-native applications and infrastructure
+- Computer graphics and ray tracing
+- Developer tools and reusable libraries
 
----
-
-## 🚀 What We Do
-
-### ⚙️ Systems Programming
-
-Exploring low-level programming, memory management,
-operating systems, networking, and performance engineering.
-
-### 🏦 Financial Technology
-
-Building and experimenting with financial applications,
-trading systems, market infrastructure, and financial software.
-
-### ☁️ Backend & Cloud Engineering
-
-Designing scalable backend services, APIs, distributed systems,
-and cloud-native applications.
-
-### 🎨 Computer Graphics
-
-Exploring graphics programming, ray tracing,
-rendering algorithms, and mathematical foundations.
-
-### 🛠️ Developer Tools
-
-Creating reusable libraries, utilities, and tools
-that improve software development workflows.
+We believe great software is built through engineering discipline,
+continuous learning, experimentation, and attention to detail.
 
 ---
 
-## 💻 Technology Stack
+## Our Mission
 
-Our projects explore technologies including:
+To transform ideas into thoughtfully engineered software through
+continuous learning, experimentation, and technical excellence.
 
-**Languages**
+## Our Vision
 
-- C
-- C#
-- TypeScript
-- JavaScript
-- SQL
-
-**Frameworks & Platforms**
-
-- .NET
-- ASP.NET Core
-- React
-- Node.js
-
-**Infrastructure & Tools**
-
-- Docker
-- GitHub Actions
-- RabbitMQ
-- MongoDB
-- PostgreSQL
-
-Technology choices depend on each project's requirements.
+To become a recognized technology brand known for engineering
+excellence, innovation, and dependable software solutions.
 
 ---
 
-## 🧠 Our Engineering Philosophy
+## Our Core Values
 
-We believe great software starts with strong fundamentals.
-
-Our engineering principles include:
-
-- **Correctness First:** Build systems that behave predictably.
-- **Simplicity:** Avoid unnecessary complexity.
-- **Performance:** Understand and measure system behaviour.
-- **Maintainability:** Write code that remains understandable.
-- **Reliability:** Design for failures and recovery.
-- **Continuous Learning:** Improve through experimentation.
+| Value | Principle |
+|-------|-----------|
+| Engineering Excellence | Prioritize correctness, performance, and maintainability. |
+| Innovation | Explore new technologies and challenge conventional approaches. |
+| Reliability | Build dependable systems through disciplined engineering. |
+| Continuous Learning | Improve through research, experimentation, and practical development. |
+| Simplicity | Prefer clear, elegant solutions over unnecessary complexity. |
+| Ownership | Take responsibility for the quality and sustainability of our work. |
 
 ---
 
-## 📂 Projects
+# Brand Identity
 
-Our repositories contain software projects,
-technical experiments, and engineering research.
+Our visual identity represents engineering precision, innovation,
+reliability, and simplicity.
 
-As projects become available, they will be featured here.
+## Brand Information
 
----
-
-## 🌍 Connect With Us
-
-**Organization:** Mbalo Technologies
-
-**Location:** Cape Town, South Africa
-
-**Website:** mbalotech.co.za (coming soon)
-
-**GitHub:** https://github.com/mbalo-technologies
+| Property | Value |
+|----------|-------|
+| Brand Name | Mbalo Technologies |
+| Short Name | Mbalo Tech |
+| Tagline | Engineering Ideas Into Reality. |
+| Logo | Concept 01 |
+| Brand Owner | Odwa Mbalo |
+| Brand Guidelines Version | 1.0 |
 
 ---
 
-<div align="center">
+## Logo
 
-### Mbalo Technologies
+The official Mbalo Technologies logo is based on **Logo Concept 01**.
+
+### Design Elements
+
+The logo consists of:
+
+- A bold, geometric **M monogram**
+- A distinctive teal diagonal accent
+- A modern navy **Mbalo** wordmark
+- **TECHNOLOGIES** displayed beneath the wordmark in uppercase lettering
+
+The design communicates:
+
+- Engineering precision
+- Structural integrity
+- Innovation
+- Professionalism
+- Forward progress
+
+### Logo Variations
+
+| Variation | Usage |
+|-----------|-------|
+| Primary Horizontal | Websites, documentation, presentations |
+| Standalone Monogram | GitHub avatar, application icons, favicons |
+| Reversed | Dark backgrounds |
+| Monochrome | Single-colour applications |
+
+### Logo Usage Guidelines
+
+**Do:**
+
+- Maintain the original logo proportions.
+- Use approved brand colours.
+- Preserve sufficient clear space.
+- Ensure adequate contrast.
+- Use approved logo assets.
+
+**Do not:**
+
+- Stretch or distort the logo.
+- Rotate the monogram.
+- Modify the teal accent.
+- Introduce shadows or gradients.
+- Rearrange the logo elements.
+- Place the logo on visually distracting backgrounds.
+
+### Logo Clear Space
+
+Maintain a minimum clear space around the logo equal to
+25% of the monogram's height.
+
+### Recommended Minimum Sizes
+
+| Asset | Minimum Size |
+|-------|--------------|
+| Primary Logo | 180px wide |
+| Monogram | 32 × 32px |
+| Favicon | 16 × 16px |
+
+These are preliminary recommendations and should be validated
+against the final vector artwork.
+
+---
+
+# Colour Palette
+
+Mbalo Technologies uses a restrained colour palette that communicates
+professionalism, clarity, reliability, and innovation.
+
+## Primary Colours
+
+### Deep Navy
+
+**HEX:** `#101C2E`
+
+Primary applications:
+
+- Logo wordmark
+- Headings
+- Navigation
+- Dark backgrounds
+- Primary interface elements
+
+### Engineering Teal
+
+**HEX:** `#007F77`
+
+Primary applications:
+
+- Logo accent
+- Interactive highlights
+- Selected states
+- Brand emphasis
+- Supporting interface elements
+
+### White
+
+**HEX:** `#FFFFFF`
+
+Primary applications:
+
+- Light backgrounds
+- Negative space
+- Reversed typography
+- Clean interface layouts
+
+## Supporting Colours
+
+| Colour | HEX | Usage |
+|--------|-----|-------|
+| Deep Navy | `#101C2E` | Primary brand colour |
+| Engineering Teal | `#007F77` | Accent colour |
+| White | `#FFFFFF` | Primary background |
+| Slate | `#475569` | Secondary text |
+| Light Slate | `#E2E8F0` | Borders and dividers |
+| Cloud | `#F8FAFC` | Secondary backgrounds |
+
+## Accessibility
+
+Digital interfaces should follow WCAG AA accessibility standards.
+
+Recommended minimum contrast ratios:
+
+- Normal text: **4.5:1**
+- Large text: **3:1**
+- Essential interface graphics: **3:1**
+
+---
+
+# Typography
+
+Our typography reflects clarity, technical precision, and modern
+software engineering.
+
+## Primary Typeface
+
+### Inter
+
+Recommended for:
+
+- Website headings
+- Documentation
+- User interfaces
+- Presentations
+- Brand communications
+
+### Font Weights
+
+| Weight | Usage |
+|--------|-------|
+| Regular 400 | Body text |
+| Semibold 600 | Section headings |
+| Bold 700 | Main headings |
+
+## Technical Typeface
+
+### JetBrains Mono
+
+Recommended for:
+
+- Code examples
+- Technical documentation
+- Terminal interfaces
+- Repository identifiers
+- Developer-focused content
+
+## Typography Guidelines
+
+1. Prefer sentence case for headings.
+2. Maintain consistent spacing and alignment.
+3. Avoid decorative typography.
+4. Use monospaced fonts for technical content.
+5. Prioritize readability over visual complexity.
+
+> **Note:** Inter is the recommended supporting typeface.
+> The original Concept 01 wordmark should remain unchanged
+> until the final vector artwork is established.
+
+---
+
+# Brand Voice
+
+Mbalo Technologies communicates with clarity, confidence,
+technical precision, and authenticity.
+
+## Communication Principles
+
+### Professional
+
+Communicate clearly and accurately.
+
+### Technical
+
+Demonstrate engineering expertise without unnecessary jargon.
+
+### Direct
+
+Prefer concise and meaningful explanations.
+
+### Curious
+
+Encourage learning, experimentation, and exploration.
+
+### Authentic
+
+Avoid exaggerated claims and unnecessary marketing language.
+
+## Writing Style
+
+**Preferred:**
+
+> We design and build reliable software systems with an emphasis
+> on performance, maintainability, and engineering quality.
+
+**Avoid:**
+
+> We revolutionize the digital universe with groundbreaking
+> next-generation technology.
+
+## Tone by Channel
+
+| Channel | Tone |
+|---------|------|
+| Website | Confident and professional |
+| GitHub | Technical and approachable |
+| Documentation | Precise and instructional |
+| Blog | Educational and thoughtful |
+| Social Media | Concise and engaging |
+| Business Proposals | Formal and outcome-focused |
+
+---
+
+# Digital Brand Applications
+
+## GitHub Organization
+
+**Organization Name:** Mbalo Technologies
+
+**Suggested Handle:** `mbalo-technologies`
+
+### Organization Description
+
+> Independent software engineering initiative focused on building
+> reliable systems, exploring emerging technologies, and transforming
+> ideas into practical software solutions.
+
+### GitHub Avatar
+
+Use the standalone geometric M monogram from Logo Concept 01.
+
+### Repository Naming
+
+Repository names should use lowercase kebab-case.
+
+Examples:
+
+```text
+systems-lab
+trading-engine
+raytracer
+dotnet-toolkit
+fintech-lab
+```
+
+### Repository Standards
+
+Each public repository should ideally contain:
+
+```text
+repository-name/
+├── .github/
+│   └── workflows/
+├── docs/
+├── src/
+├── tests/
+├── .editorconfig
+├── .gitignore
+├── README.md
+├── LICENSE
+└── CONTRIBUTING.md
+```
+
+Repository structures may vary depending on the technology and
+project requirements.
+
+---
+
+# Website Identity
+
+## Suggested Navigation
+
+- Home
+- Projects
+- Engineering
+- About
+- Contact
+
+## Homepage Headline
+
+**Engineering Ideas Into Reality.**
+
+## Supporting Statement
+
+Mbalo Technologies explores the intersection of software engineering,
+systems programming, and modern technology, transforming ideas into
+reliable, thoughtfully designed software.
+
+---
+
+# Visual Design Language
+
+Our visual language should reflect the same discipline and
+precision as our engineering practices.
+
+## Design Principles
+
+### Geometric
+
+Use structured shapes, deliberate alignment, and balanced compositions.
+
+### Minimal
+
+Avoid unnecessary decoration and visual complexity.
+
+### Technical
+
+Use authentic engineering visuals and meaningful diagrams.
+
+### Consistent
+
+Maintain a unified appearance across platforms.
+
+### Functional
+
+Prioritize clarity, usability, and accessibility.
+
+## Preferred Visual Subjects
+
+- Software architecture
+- Computing infrastructure
+- Developer workspaces
+- Systems programming
+- Technical diagrams
+- Abstract geometric structures
+
+Avoid generic imagery that does not communicate a meaningful
+engineering concept.
+
+---
+
+# Brand Assets
+
+Official brand assets should be maintained in a dedicated directory.
+
+## Recommended Structure
+
+```text
+mbalo-brand/
+├── logos/
+│   ├── primary/
+│   ├── reversed/
+│   ├── monochrome/
+│   └── monogram/
+├── icons/
+├── typography/
+├── guidelines/
+└── social/
+```
+
+## Supported Formats
+
+| Format | Purpose |
+|--------|---------|
+| SVG | Websites and scalable graphics |
+| PNG | GitHub, social media, presentations |
+| PDF | Print-ready artwork |
+| ICO | Browser favicons |
+| WebP | Optimized web assets |
+
+All logo variations should be derived from an approved
+master vector asset.
+
+---
+
+# Brand Governance
+
+The Mbalo Technologies brand identity should remain consistent
+across projects, repositories, documentation, and digital platforms.
+
+## Brand Owner
+
+**Odwa Mbalo**
+
+## Versioning
+
+| Version | Description |
+|---------|-------------|
+| 1.0 | Initial brand identity |
+| 1.1 | Minor refinements and additional applications |
+| 2.0 | Significant identity changes |
+
+Any changes to the logo, primary colours, or typography should
+be documented and versioned.
+
+---
+
+# Our Engineering Philosophy
+
+At Mbalo Technologies, we believe that software engineering is
+more than writing code.
+
+It is about understanding problems, making deliberate design
+decisions, and building solutions that remain reliable,
+maintainable, and useful over time.
+
+Our approach emphasizes:
+
+- Understanding fundamentals
+- Writing clean and maintainable code
+- Designing for reliability
+- Measuring performance
+- Testing critical behaviour
+- Documenting architectural decisions
+- Learning through practical experimentation
+
+We value thoughtful engineering over unnecessary complexity.
+
+---
+
+# Brand Statement
+
+> **Mbalo Technologies exists to turn ideas into reliable,
+> thoughtfully engineered software.**
+
+Our identity reflects a commitment to technical excellence,
+continuous learning, and meaningful innovation.
+
+---
+
+**Mbalo Technologies**
 
 *Engineering Ideas Into Reality.*
 
-</div>
+© Mbalo Technologies. All rights reserved.
